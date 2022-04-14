@@ -23,6 +23,7 @@ E
 F
 
 - Frame - definição para frame em nosso contexto é: moldura
+  - https://www.javaprogressivo.net/2012/11/JFrame-e-JPanel-Introducao-ao-estudo-de-GUI-em-Java.html
 
 G
 
@@ -30,7 +31,14 @@ H
 
 I
 
+
+
+- import - Import: usado para importar classes de um pacote
+  - import javax.swing.JFrame;
+
 J
+
+- JFrame nada mais é que uma classe, essa classe é que será responsável por criar a tela em que iremos desenhar, colocar botões, menus, caixas de texto e tudo mais que existem nas janelas de aplicativos.
 
 K
 
@@ -44,11 +52,16 @@ O
 
 P
 
+- package - Pacotes: é um método de organizar grupos de classes…
+
 Q
 
 R
 
 S
+
+- Swing é um framework que disponibiliza um conjunto de elementos gráficos para ser utilizado na plataforma Java.
+  - https://www.devmedia.com.br/java-swing-conheca-os-componentes-jtextfield-e-jformattedtextfield/30981
 
 T
 
