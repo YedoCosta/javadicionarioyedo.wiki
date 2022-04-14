@@ -63,7 +63,13 @@ S
 
 T
 
-U - URI – Classe JAVA.NET.URI – esta classe fornece método para criar instancia de URI (Identificador Uniforme de Recursos) de seus componentes ou analisando a forma de string desses componentes, para acessar e recuperar diferentes componentes de uma instancia de URI.
+- try catch - Um bloco try é chamado de bloco protegido porque, caso ocorra algum problema com os comandos dentro do bloco, a execução desviará para os blocos catch
+  - https://www.devmedia.com.br/blocos-try-catch/7339
+
+
+U 
+
+- URI – Classe JAVA.NET.URI – esta classe fornece método para criar instancia de URI (Identificador Uniforme de Recursos) de seus componentes ou analisando a forma de string desses componentes, para acessar e recuperar diferentes componentes de uma instancia de URI.
 
 V - Vetores – são estruturas de dados cujas variáveis indexadas representam um conjunto de valores do mesmo tipo. No java os vetores são objetos e como tal é necessário alocação de memória.
 
