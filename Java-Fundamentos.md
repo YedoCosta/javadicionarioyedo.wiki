@@ -1,7 +1,4 @@
 
-
-continue: pula a execução do código que viria após essa linha.
-
 A-
 
 - Array - Armazena vários valores em uma variável indexada.
@@ -24,6 +21,7 @@ F
 
 - Frame - definição para frame em nosso contexto é: moldura
   - https://www.javaprogressivo.net/2012/11/JFrame-e-JPanel-Introducao-ao-estudo-de-GUI-em-Java.html
+  - funcionalidades da classe JFrame, veja a documentação em: http://docs.oracle.com/javase/6/docs/api/javax/swing/JFrame.html
 
 G
 
