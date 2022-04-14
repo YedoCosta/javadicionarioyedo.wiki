@@ -1,28 +1,28 @@
-abstract: utilizado para definir uma classe ou um método abstrato.
 
-array: também denominado matriz, faz parte do pacote java.util (API do Java). São objetos de recipientes que contém um número fixo de valores de um único tipo. 
-
-break: utilizado para abandonar uma estrutura de repetição.
 
 continue: pula a execução do código que viria após essa linha.
 
 A-
 
-Array - Armazena vários valores em uma variável indexada.
+- Array - Armazena vários valores em uma variável indexada.
+- abstract: utilizado para definir uma classe ou um método abstrato.
 
 B
 
-break - é usado para parar uma declaração switch ou um loop.
+- break - é usado para parar uma declaração switch ou um loop.
 
 C
 
-Case - O switch case é uma estrutura de decisão usada quando precisamos testar condições para determinar qual função
+- Case - O switch case é uma estrutura de decisão usada quando precisamos testar condições para determinar qual função
+- continue: pula a execução do código que viria após essa linha.
 
 D
 
 E
 
 F
+
+- Frame - definição para frame em nosso contexto é: moldura
 
 G
 
