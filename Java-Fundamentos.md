@@ -9,7 +9,7 @@ B
 - break - é usado para parar uma declaração switch ou um loop.
 
 C
-
+- Classe - é a abstração de seus objetos, ou ainda, pode ser vista como um projeto que servira de referencia para originar objetos.
 - Case - O switch case é uma estrutura de decisão usada quando precisamos testar condições para determinar qual função
 - continue: pula a execução do código que viria após essa linha.
 
@@ -37,6 +37,7 @@ I
 J
 
 - JFrame nada mais é que uma classe, essa classe é que será responsável por criar a tela em que iremos desenhar, colocar botões, menus, caixas de texto e tudo mais que existem nas janelas de aplicativos.
+- JDBC - responsável pela conexão com diversos tipos de Banco de Dados. 
 
 K
 
@@ -47,6 +48,9 @@ M
 N
 
 O
+
+- Objeto - pode ser definido como a materialização de uma abstração, que possui características e ações definidas.
+- Orientação Objeto (OO) - é estruturado em quatro pilares: Abstracão, Herança, Polimorfismo, Encapsulamento.
 
 P
 
